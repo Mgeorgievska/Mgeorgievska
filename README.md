@@ -4,9 +4,9 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · mgeorgievska</sub></p>
-<h1>marija</h1>
+<h1>Marija</h1>
 <h2>Full-stack engineer</h2>
-<p>Building software and doing research and analysis.</p>
+<p>Building software, doing research and analysis.</p>
 <p><strong>● Building and sharing work </strong></p>
 
 <p><a href="https://github.com/mgeorgievska">GitHub</a></p>
@@ -28,7 +28,7 @@
 </tr>
 </table>
 
-<p><sub>Building software and doing research and analysis.</sub></p>
+<p><sub>Building software, doing research and analysis.</sub></p>
 
 <h2>Proof at a glance</h2>
 
