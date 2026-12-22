@@ -5,9 +5,9 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · mgeorgievska</sub></p>
 <h1>marija</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<h2>Full-stack engineer</h2>
+<p>Building software and doing research and analysis.</p>
+<p><strong>● Building and sharing work </strong></p>
 
 <p><a href="https://github.com/mgeorgievska">GitHub</a></p>
 </td>
@@ -28,7 +28,7 @@
 </tr>
 </table>
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+<p><sub>Building software and doing research and analysis.</sub></p>
 
 <h2>Proof at a glance</h2>
 
